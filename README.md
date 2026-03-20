@@ -20,7 +20,7 @@ of classical sophistication with a sense of grandeur and history to any project.
 
 > [!IMPORTANT]
 >
-> Since these fonts are initials, it only works with Uppercase character (`A-Z`)
+> Since these fonts are initials, it only works with UPPERCASE character (`A-Z`)
 > only. You will observe tofu for lowercase.
 
 
