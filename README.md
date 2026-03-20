@@ -18,6 +18,11 @@ brings timeless traditional elegance and decorative artistry into your designs.
 It is perfect for luxurious titles, editorial design, or branding with a touch
 of classical sophistication with a sense of grandeur and history to any project.
 
+> [!IMPORTANT]
+>
+> Since these fonts are initials, it only works with Uppercase character (`A-Z`)
+> only. You will observe tofu for lowercase.
+
 
 
 
